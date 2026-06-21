@@ -1,0 +1,216 @@
+.translate-form {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(99, 102, 241, 0.12);
+  border-radius: 1.5rem;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+  padding: 1.25rem;
+  backdrop-filter: blur(8px);
+}
+
+.translate-form__toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: end;
+  margin-bottom: 1rem;
+}
+
+.translate-form__language-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.translate-form__label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.translate-form__select {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.85rem;
+  background: #fff;
+  color: #111827;
+  max-height: 12rem;
+}
+
+.translate-form__select:focus {
+  outline: 2px solid rgba(79, 70, 229, 0.35);
+  border-color: #6366f1;
+}
+
+.translate-form__swap {
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid #dbeafe;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 1.25rem;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.translate-form__swap:hover {
+  transform: rotate(180deg);
+  background: #dbeafe;
+}
+
+.translate-form__panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.translate-form__panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 280px;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  background: #fff;
+  overflow: hidden;
+}
+
+.translate-form__panel--output {
+  background: #f8fafc;
+}
+
+.translate-form__panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.translate-form__panel-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #374151;
+}
+
+.translate-form__actions {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.translate-form__icon-button {
+  width: 2.25rem;
+  height: 2.25rem;
+  border: none;
+  border-radius: 0.65rem;
+  background: #eef2ff;
+}
+
+.translate-form__icon-button:hover:not(:disabled) {
+  background: #e0e7ff;
+}
+
+.translate-form__textarea,
+.translate-form__output {
+  flex: 1;
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  resize: none;
+  background: transparent;
+  color: #111827;
+}
+
+.translate-form__textarea:focus {
+  outline: none;
+}
+
+.translate-form__output {
+  min-height: 220px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.translate-form__output--loading {
+  color: #6b7280;
+  font-style: italic;
+}
+
+.translate-form__meta {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 1rem 0.85rem;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.translate-form__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.translate-form__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #374151;
+  font-size: 0.95rem;
+}
+
+.translate-form__translate-button {
+  padding: 0.85rem 1.5rem;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #4f46e5, #2563eb);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.25);
+}
+
+.translate-form__translate-button:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.translate-form__message {
+  margin: 0.85rem 0 0;
+  font-size: 0.92rem;
+  color: #047857;
+}
+
+.translate-form__message--error {
+  color: #b91c1c;
+}
+
+@media (max-width: 820px) {
+  .translate-form__panels {
+    grid-template-columns: 1fr;
+  }
+
+  .translate-form__toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .translate-form__swap {
+    justify-self: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .translate-form {
+    padding: 1rem;
+    border-radius: 1rem;
+  }
+
+  .translate-form__footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .translate-form__translate-button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,54 @@
+.translate-app {
+  min-height: 100vh;
+  padding: 2.5rem 1rem 3rem;
+  background:
+    radial-gradient(circle at top left, rgba(99, 102, 241, 0.18), transparent 28%),
+    radial-gradient(circle at top right, rgba(14, 165, 233, 0.16), transparent 24%),
+    #eef2ff;
+}
+
+.translate-app__header {
+  max-width: 980px;
+  margin: 0 auto 1.5rem;
+  text-align: center;
+}
+
+.translate-app__logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-bottom: 0.75rem;
+  border-radius: 1rem;
+  background: linear-gradient(135deg, #4f46e5, #0ea5e9);
+  box-shadow: 0 12px 30px rgba(79, 70, 229, 0.25);
+}
+
+.translate-app__logo-icon {
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.translate-app__title {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  color: #111827;
+}
+
+.translate-app__subtitle {
+  margin: 0.5rem 0 0;
+  color: #4b5563;
+}
+
+.translate-app__main {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+@media (max-width: 640px) {
+  .translate-app {
+    padding-top: 1.5rem;
+  }
+}
